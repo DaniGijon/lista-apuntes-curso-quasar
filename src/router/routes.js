@@ -2,7 +2,11 @@ const routes = [
   {
     path: '/',
     component: () => import('layouts/MainLayout.vue'),
-    children: [{ path: '', component: () => import('pages/IndexPage.vue') }],
+    children: [
+      { path: '', component: () => import('pages/IndexPage.vue') },
+      { path: '/aboutPage', component: () => import('pages/AboutPage.vue') },
+      { path: '/apuntes', component: () => import('pages/Apuntes.vue') },
+    ],
   },
 
   // Always leave this as last one,

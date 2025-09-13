@@ -57,6 +57,9 @@ export default [
 
       // allow debugger during development only
       'no-debugger': process.env.NODE_ENV === 'production' ? 'error' : 'off',
+
+      // permitir nombres simples para los componentes, sin comprobar posible duplicidad
+      'vue/multi-word-component-names': 'off',
     },
   },
 
